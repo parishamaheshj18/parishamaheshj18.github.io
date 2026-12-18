@@ -18,6 +18,18 @@
         <div class="slide-backdrop"></div>
         <div class="slide-fg"></div>
     </div>
+    <div class="slide" style="--bg:url('images/Slideshow/MIG2026_presenting_1.jpg')" data-eyebrow="Presenting Hidden in Plain Sight at MIG 2026 · Charleston, USA">
+        <div class="slide-backdrop"></div>
+        <div class="slide-fg"></div>
+    </div>
+    <div class="slide" style="--bg:url('images/Slideshow/MIG2026_poster.jpg')" data-eyebrow="Poster session, MIG 2026 · Charleston, USA">
+        <div class="slide-backdrop"></div>
+        <div class="slide-fg"></div>
+    </div>
+    <div class="slide" style="--bg:url('images/Slideshow/MIG2026_presenting_2.jpg')" data-eyebrow="Talk at Motion, Interaction and Games 2026 · Charleston, USA">
+        <div class="slide-backdrop"></div>
+        <div class="slide-fg"></div>
+    </div>
     <div class="slide" style="--bg:url('images/Slideshow/UCAL_2019.png')" data-eyebrow="UCAL-JAP Systems(Best Intern Award) 2019 · Chennai, India">
         <div class="slide-backdrop"></div>
         <div class="slide-fg"></div>
@@ -313,6 +325,17 @@
         <div class="wrap">
             <h2 class="section-title">Projects</h2>
             <div class="project-grid">
+                <button type="button" class="project-tile"
+                    data-title="Hidden in Plain Sight: Stressed Birefringent Surfaces for Revelation"
+                    data-desc="Transparent materials like goggles, protective walls, and plastic cases are rendered in games as clear, featureless surfaces, yet stressed plastic seen between two polarizers shows vivid rainbow fringes. This work uses that effect to hide information inside a material itself: a hidden image or a forming crack is stored in the plastic's stress pattern and appears only when the player rotates a polarizer. It adds a stressed birefringent plastic BSDF to Mitsuba 3 that computes retardance from each ray's path length through the object, so no thickness map is needed, and produces true per-wavelength Michel-Lévy fringe colors. A carrier-plus-content pipeline turns any image into a stress map that still looks like ordinary stressed plastic, and a single analyzer angle drives the reveal for only about 28% extra render time. Joint work with Lilian Xiao and D. S. Dhillon, MIG 2026 (Motion, Interaction and Games), Charleston."
+                    data-tags="Polarized Rendering · Mitsuba 3 · Photoelasticity · Games"
+                    data-link="https://clemson.box.com/s/t3ntt1iynd69u33gy0rkp7oxfiatfk99"
+                    data-link-label="Watch the video">
+                    <span class="project-card">
+                        <span class="project-thumb" data-img="images/projects/birefringent-revelation.png"></span>
+                        <span class="project-tile-title">Hidden in Plain Sight: Stressed Birefringent Surfaces</span>
+                    </span>
+                </button>
                 <button type="button" class="project-tile"
                     data-title="Iridescent Analyzer"
                     data-desc="Imagine if you could capture the shimmering, angle-dependent color of a hummingbird feather from a video and reuse it in graphical renderings. Iridescent Analyzer is a multi-species structural-color pipeline for birds and insects: paint body-part regions (crown, back, neck) on a few keyframes, let SAM 2 propagate those masks across the full video on a Colab GPU, then measure per-frame hue, chroma, and brightness in CIE LAB space. Hue is treated as a circular variable with directional statistics to derive hue spread, hue velocity, and a combined iridescence index, all explored through interactive Streamlit charts."
